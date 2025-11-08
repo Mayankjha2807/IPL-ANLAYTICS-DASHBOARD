@@ -1,0 +1,21 @@
+match_id,date,team1,team2,venue,toss_winner,toss_decision,winner,win_margin,win_type,player_of_match,team1_score,team2_score,season
+1,2023-03-31,CSK,GT,Chepauk,CSK,bat,CSK,5,wickets,Devon Conway,178/7,174/6,2023
+2,2023-04-01,PBKS,KKR,Mohali,PBKS,bat,PBKS,54,runs,Shikhar Dhawan,191/5,137/10,2023
+3,2023-04-02,LSG,DC,Lucknow,LSG,bat,LSG,50,runs,KL Rahul,193/6,143/9,2023
+4,2023-04-03,SRH,RR,Hyderabad,RR,bowl,RR,72,runs,Jos Buttler,175/9,203/5,2023
+5,2023-04-04,RCB,MI,Bangalore,RCB,bat,RCB,8,wickets,Virat Kohli,171/7,172/2,2023
+6,2023-04-05,GT,KKR,Ahmedabad,GT,bat,GT,7,wickets,Shubman Gill,204/4,179/7,2023
+7,2023-04-06,CSK,LSG,Chennai,CSK,bat,CSK,12,runs,MS Dhoni,217/7,205/7,2023
+8,2023-04-07,DC,PBKS,Delhi,DC,bowl,PBKS,4,wickets,Liam Livingstone,159/7,163/6,2023
+9,2023-04-08,MI,RR,Mumbai,MI,bat,RR,23,runs,Yashasvi Jaiswal,212/7,189/6,2023
+10,2023-04-09,SRH,RCB,Hyderabad,SRH,bowl,RCB,35,runs,Glenn Maxwell,186/5,151/8,2023
+11,2023-04-10,KKR,GT,Kolkata,KKR,bat,GT,3,wickets,Rashid Khan,179/7,180/7,2023
+12,2023-04-11,LSG,CSK,Lucknow,LSG,bat,CSK,6,wickets,Ravindra Jadeja,192/7,193/4,2023
+13,2023-04-12,PBKS,MI,Mohali,PBKS,bat,MI,9,wickets,Rohit Sharma,214/8,216/1,2023
+14,2023-04-13,RR,DC,Jaipur,RR,bat,RR,57,runs,Sanju Samson,199/4,142/9,2023
+15,2023-04-14,RCB,SRH,Bangalore,RCB,bat,RCB,8,wickets,Faf du Plessis,186/5,187/2,2023
+16,2023-04-15,GT,CSK,Ahmedabad,GT,bat,CSK,5,wickets,Ruturaj Gaikwad,214/4,218/5,2023
+17,2023-04-16,KKR,LSG,Kolkata,KKR,bat,LSG,1,run,Nicholas Pooran,176/8,177/7,2023
+18,2023-04-17,MI,DC,Mumbai,MI,bat,MI,6,wickets,Ishan Kishan,172/5,173/4,2023
+19,2023-04-18,PBKS,RR,Mohali,PBKS,bat,RR,4,wickets,Jos Buttler,197/4,201/6,2023
+20,2023-04-19,SRH,GT,Hyderabad,SRH,bowl,GT,5,wickets,David Miller,188/9,189/5,2023
